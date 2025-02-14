@@ -1,0 +1,99 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_check.c                                         :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/01/13 21:21:27 by manter            #+#    #+#             */
+/*   Updated: 2025/01/24 03:27:40 by manter           ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "push_swap.h"
+
+void ft_print_error(char *str)
+{
+    ft_putendl_fd(str);
+    exit(1);
+}
+static int ft_is_duplicate(long value, char **str, int i)
+{
+    i++;
+    while (str[i])
+    {
+        if (ft_atoi(str[i]) == value)
+            return (0);
+        i++;
+    }
+    return (1);
+}
+static int ft_is_number(char *str)
+{
+    int i = 0;
+
+    if (str[i] == '+' || str[i] == '-')
+        i++;
+    if (str[i] == '\0')
+        return (0);
+    while(str[i])
+    {
+        if(ft_isdigit(str[i]) == 0)
+            return (0);
+        i++;
+    }
+    return (1);
+}
+static char **ft_join_split_argument(char **av, int ac)
+{
+	int i;
+	char *tmp_pointer;
+	char **f_string;
+	char *save_address;
+	
+	tmp_pointer = ft_strdup("");
+	i = 1;
+	while (i < ac)
+	{
+		if (i > 1)
+		{
+			save_address = tmp_pointer;
+			tmp_pointer = ft_strjoin(tmp_pointer, " ");
+			free(save_address);
+		}
+		save_address = tmp_pointer;
+		tmp_pointer = ft_strjoin(tmp_pointer, av[i]);
+		free(save_address);
+		i++;	
+	}
+	f_string = ft_split(tmp_pointer, ' ');
+	free(tmp_pointer);
+	return (f_string);
+}
+t_stack *ft_check(int ac, char **av, t_stack *stack_a)
+{
+    int i;
+    char **string;
+    long storage;
+    t_stack *save;
+    int checker;
+
+    save = NULL;
+    i = 0;
+    checker = i;
+    string = ft_join_split_argument(av, ac);// leaks
+     
+    while(string[i])
+    {
+        storage = ft_atoi(string[i]);
+        if (ft_is_number(string[i]) == 0)
+            ft_print_error("Error: Invalid number");
+        if (ft_is_duplicate(storage, string, i) == 0)
+            ft_print_error("Error: Duplicate value");
+        if (storage > INT_MAX || storage < INT_MIN)
+            ft_print_error("Error: Value out of range");
+        stack_a = ft_creat_stack(stack_a, checker, i, storage);
+        i++;
+    }
+    return (stack_a);
+}

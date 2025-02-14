@@ -1,9 +1,6 @@
-SRCS =
-
-SRCSB =
+SRCS =atoi.c check_ressource1.c check_ressource2.c ft_check.c ft_split.c stack.c
 
 OBJS = ${SRCS:.c=.o}
-OBJSB = ${SRCSB:.c=.o}
 
 NAME = push_swap.a
 CC = cc
@@ -14,3 +11,17 @@ CFLAGS = -Wall -Wextra -Werror
 	${CC} ${CFLAGS} -c $<
 
 all: ${NAME}
+	$(CC) $(CFLAG) push_swap.c $(NAME) -o push_swap
+
+${NAME}: ${OBJS}
+	ar rcs ${NAME} ${OBJS}
+
+clean:
+	${RM} ${OBJS}
+
+fclean: clean
+	${RM} ${NAME}
+
+re: fclean all
+
+.PHONY: clean 
