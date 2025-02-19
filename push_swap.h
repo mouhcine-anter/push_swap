@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 20:32:52 by manter            #+#    #+#             */
-/*   Updated: 2025/02/12 20:05:10 by manter           ###   ########.fr       */
+/*   Updated: 2025/02/18 01:58:21 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,4 +42,7 @@ t_stack *ft_creat_stack(t_stack *stack_a, int checker , int i, int data);
 t_stack	*get_stack_bottom(t_stack *head);
 void ft_print_error(char *str);
 void	free_stack(t_stack **head);
+void ft_pa(t_stack **b, t_stack **a);
+void ft_pb(t_stack **a, t_stack **b);
+
 #endif
