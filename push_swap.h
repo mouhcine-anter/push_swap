@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 20:32:52 by manter            #+#    #+#             */
-/*   Updated: 2025/02/18 01:58:21 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/03 20:05:06 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,5 +44,16 @@ void ft_print_error(char *str);
 void	free_stack(t_stack **head);
 void ft_pa(t_stack **b, t_stack **a);
 void ft_pb(t_stack **a, t_stack **b);
-
+void ft_sb(t_stack **stack_b);
+void ft_sa(t_stack **stack_a);
+void ft_ra(t_stack **stack_a);
+void ft_rb(t_stack **stack_b);
+void	ft_rra(t_stack **stack_a);
+void	ft_rrb(t_stack **stack_b);
+void	free_split(char **string);
+int	ft_lstsize(t_stack *lst);
+t_stack	*ft_lstlast(t_stack *lst);
+int	check_sort(t_stack **stack);
+void	ft_sort_tree(t_stack **stack);
+void ft_huge_sorte(t_stack **stack_a, t_stack **stack_b);
 #endif

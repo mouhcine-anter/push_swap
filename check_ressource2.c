@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 23:35:42 by manter            #+#    #+#             */
-/*   Updated: 2025/01/21 05:15:39 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/01 11:01:53 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,3 +60,16 @@ void	free_stack(t_stack **head)
 	}
 	*head = NULL;
 }
+void	free_split(char **string)
+{	
+	int i;
+	
+	i = 0;
+	while (string[i])
+	{
+		free(string[i]);
+		i++;
+	}
+	free(string);
+}
+

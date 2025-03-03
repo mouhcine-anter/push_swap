@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/20 05:29:50 by manter            #+#    #+#             */
-/*   Updated: 2025/01/23 23:47:06 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/03 20:27:45 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,8 +47,8 @@ static t_stack	*new_stack(int size)
 t_stack *ft_creat_stack(t_stack *stack_a, int checker, int i, int data)
 {
     if(checker == i)
-	        stack_a = new_stack(data);
+		stack_a = new_stack(data);
     else
-        add_to_stack(&stack_a, new_stack(data));		
+        add_to_stack(&stack_a, new_stack(data)); // chek if this pass by reference is importent &stack_a
     return (stack_a);
 }

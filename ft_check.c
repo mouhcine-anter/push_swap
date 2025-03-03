@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 21:21:27 by manter            #+#    #+#             */
-/*   Updated: 2025/01/24 03:27:40 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/03 19:54:12 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,7 +51,8 @@ static char **ft_join_split_argument(char **av, int ac)
 	char **f_string;
 	char *save_address;
 	
-	tmp_pointer = ft_strdup("");
+	// tmp_pointer = ft_strdup(""); RECHEK THIS 
+    tmp_pointer = NULL;
 	i = 1;
 	while (i < ac)
 	{
@@ -90,10 +91,11 @@ t_stack *ft_check(int ac, char **av, t_stack *stack_a)
             ft_print_error("Error: Invalid number");
         if (ft_is_duplicate(storage, string, i) == 0)
             ft_print_error("Error: Duplicate value");
-        if (storage > INT_MAX || storage < INT_MIN)
-            ft_print_error("Error: Value out of range");
+        // if (storage > INT_MAX || storage < INT_MIN)
+        //     ft_print_error("Error: Value out of range");rechek this olso
         stack_a = ft_creat_stack(stack_a, checker, i, storage);
         i++;
     }
+    free_split(string);
     return (stack_a);
 }
