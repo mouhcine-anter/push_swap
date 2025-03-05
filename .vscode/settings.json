@@ -9,6 +9,7 @@
         "locale": "c",
         "__locale": "c",
         "memory": "c",
-        "utility": "c"
+        "utility": "c",
+        "__node_handle": "c"
     }
 }

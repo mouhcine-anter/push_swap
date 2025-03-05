@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 20:32:52 by manter            #+#    #+#             */
-/*   Updated: 2025/03/03 20:05:06 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/05 01:37:20 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ typedef struct s_stack
 {
 int value;
 int index;
-int pos;
+int position;
 int target_pos;
 int cost_a;
 int cost_b;
@@ -56,4 +56,7 @@ t_stack	*ft_lstlast(t_stack *lst);
 int	check_sort(t_stack **stack);
 void	ft_sort_tree(t_stack **stack);
 void ft_huge_sorte(t_stack **stack_a, t_stack **stack_b);
+int ft_target_pos(t_stack **stack_a, t_stack **stack_b);
+int	ft_absolut_value(int nbr);
+void ft_costs(t_stack **stack_a, t_stack **stack_b);
 #endif
