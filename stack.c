@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/20 05:29:50 by manter            #+#    #+#             */
-/*   Updated: 2025/03/03 20:27:45 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/05 21:24:24 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,7 +36,7 @@ static t_stack	*new_stack(int size)
 		return (NULL);
 	new->value = size;
 	new->index = 0;
-	new->pos = -1;
+	new->position = -1;
 	new->target_pos = -1;
 	new->cost_a = -1;
 	new->cost_b = -1;

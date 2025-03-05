@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/01 12:44:10 by manter            #+#    #+#             */
-/*   Updated: 2025/03/01 13:41:11 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/05 20:54:37 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,4 +44,10 @@ void	ft_rrb(t_stack **stack_b)
     ft_reverse_rotate(stack_b);
     ft_putendl_fd("rrb");
     
+}
+void ft_rrr(stack_a, stack_b)
+{
+	ft_reverse_rotate(stack_b);
+	ft_reverse_rotate(stack_a);
+	ft_putendl_fd("rrr");
 }

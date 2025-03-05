@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/02 03:02:52 by manter            #+#    #+#             */
-/*   Updated: 2025/03/05 01:38:58 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/05 21:49:43 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,17 +66,14 @@ void ft_push_all(t_stack **stack_a, t_stack **stack_b)
 }
 void ft_huge_sorte(t_stack **stack_a, t_stack **stack_b)
 {
-    t_stack *b;
-
-	b = *stack_b;
 	ft_push_all(stack_a, stack_b);
 	ft_sort_tree(stack_a);
-	while(b)
+	while(*stack_b)
 	{
 		ft_target_pos(stack_a, stack_b);
-		////// re chek costes fct 
-		b = b -> next;//watffffffffff
+		ft_costs(stack_a,stack_b);
+		chose_and_push(stack_a, stack_b);	
 	}
-	 
-	 
-}
+	if(!check_sort(stack_a))
+		rotate(stack_a);
+}		

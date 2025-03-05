@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/05 00:57:12 by manter            #+#    #+#             */
-/*   Updated: 2025/03/05 01:38:31 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/05 20:48:05 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,4 +39,25 @@ void ft_costs(t_stack **stack_a, t_stack **stack_b)
         tmp -> cost_b = ft_cost_b(tmp -> position , size_b);
         tmp = tmp -> next;
     }   
+}
+void	chose_and_push(t_stack **stack_a, t_stack **stack_b)
+{
+	t_stack	*head_b;
+	int		less_move;
+	int		cost_a;
+	int		cost_b;
+
+	less_move = INT_MAX;
+	head_b = *stack_b;
+	while (head_b)
+	{
+		if (ft_abs(head_b->cost_b) + ft_abs(head_b->cost_a) < less_move)
+		{
+			less_move = ft_abs(head_b->cost_b) + ft_abs(head_b->cost_a);
+			cost_a = head_b->cost_a;
+			cost_b = head_b->cost_b;
+		}
+		head_b = head_b->next;
+	}
+	push(cost_a, cost_b, stack_a, stack_b);
 }
