@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/05 20:48:56 by manter            #+#    #+#             */
-/*   Updated: 2025/03/05 21:29:33 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/06 12:29:06 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -70,12 +70,12 @@ static void ft_rb_or_rrb(int *cost_b, t_stack **stack_b)
     }
 }
 
-void push(cost_a, cost_b, stack_a, stack_b)
+void ft_push(int cost_a, int cost_b, t_stack **stack_a, t_stack **stack_b)
 {
     if(cost_a > 0 && cost_b < 0)
         ft_rr_ab(&cost_a,&cost_b,stack_a, stack_b);
     else if(cost_a < 0 && cost_b < 0)
-        ft_rr_ab(&cost_a,&cost_b,stack_a, stack_b);
+        ft_rrr_ab(&cost_a,&cost_b,stack_a, stack_b);
     ft_ra_or_rra(&cost_a,stack_a);
     ft_rb_or_rrb(&cost_b,stack_b);
 }

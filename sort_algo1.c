@@ -6,11 +6,24 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/02 03:02:52 by manter            #+#    #+#             */
-/*   Updated: 2025/03/05 21:49:43 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/06 12:53:07 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+
+void  the_big_bang(t_stack **stack_a, t_stack **stack_b)
+{
+    int size ;
+
+    size = ft_lstsize(*stack_a);
+    if(size == 2)
+        ft_sa(stack_a);
+    else if(size == 3)
+        ft_sort_tree(stack_a);
+    else if(size > 3)
+        ft_huge_sorte(stack_a, stack_b);
+}
 
 void	ft_sort_tree(t_stack **stack)
 {
@@ -75,5 +88,5 @@ void ft_huge_sorte(t_stack **stack_a, t_stack **stack_b)
 		chose_and_push(stack_a, stack_b);	
 	}
 	if(!check_sort(stack_a))
-		rotate(stack_a);
+		ft_rotate(stack_a);
 }		

@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/05 00:57:12 by manter            #+#    #+#             */
-/*   Updated: 2025/03/05 20:48:05 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/06 12:28:26 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,9 +30,9 @@ void ft_costs(t_stack **stack_a, t_stack **stack_b)
     int size_b;
     t_stack *tmp;
 
-    tmp = stack_b;
-    size_a = ft_lstsize(stack_a);
-    size_b = ft_lstsize(stack_b);
+    tmp = *stack_b;
+    size_a = ft_lstsize(*stack_a);
+    size_b = ft_lstsize(*stack_b);
     while(tmp)
     {
         tmp -> cost_a = ft_cost_a(tmp -> target_pos, size_a);
@@ -51,13 +51,13 @@ void	chose_and_push(t_stack **stack_a, t_stack **stack_b)
 	head_b = *stack_b;
 	while (head_b)
 	{
-		if (ft_abs(head_b->cost_b) + ft_abs(head_b->cost_a) < less_move)
+		if (ft_absolut_value(head_b->cost_b) + ft_absolut_value(head_b->cost_a) < less_move)
 		{
-			less_move = ft_abs(head_b->cost_b) + ft_abs(head_b->cost_a);
+			less_move = ft_absolut_value(head_b->cost_b) + ft_absolut_value(head_b->cost_a);
 			cost_a = head_b->cost_a;
 			cost_b = head_b->cost_b;
 		}
 		head_b = head_b->next;
 	}
-	push(cost_a, cost_b, stack_a, stack_b);
+	ft_push(cost_a, cost_b, stack_a, stack_b);
 }

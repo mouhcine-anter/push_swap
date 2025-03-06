@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 20:32:52 by manter            #+#    #+#             */
-/*   Updated: 2025/03/05 21:06:39 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/06 12:36:23 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,11 +56,13 @@ t_stack	*ft_lstlast(t_stack *lst);
 int	check_sort(t_stack **stack);
 void	ft_sort_tree(t_stack **stack);
 void ft_huge_sorte(t_stack **stack_a, t_stack **stack_b);
-int ft_target_pos(t_stack **stack_a, t_stack **stack_b);
+void ft_target_pos(t_stack **stack_a, t_stack **stack_b);
 int	ft_absolut_value(int nbr);
 void ft_costs(t_stack **stack_a, t_stack **stack_b);
 void	chose_and_push(t_stack **stack_a, t_stack **stack_b);
-void push(cost_a, cost_b, stack_a, stack_b);
-ft_rr(t_stack **stack_a, t_stack **stack_b);
-void ft_rrr(stack_a, stack_b);
+void ft_push(int cost_a, int cost_b, t_stack **stack_a, t_stack **stack_b);
+void ft_rr(t_stack **stack_a, t_stack **stack_b);
+void ft_rrr(t_stack **stack_a, t_stack **stack_b);
+void ft_rotate(t_stack **stack_a);
+void  the_big_bang(t_stack **stack_a, t_stack **stack_b);
 #endif

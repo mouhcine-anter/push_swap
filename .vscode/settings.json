@@ -10,6 +10,7 @@
         "__locale": "c",
         "memory": "c",
         "utility": "c",
-        "__node_handle": "c"
+        "__node_handle": "c",
+        "text": "cpp"
     }
 }
