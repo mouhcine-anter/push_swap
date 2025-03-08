@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/02 03:02:52 by manter            #+#    #+#             */
-/*   Updated: 2025/03/06 12:53:07 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/08 00:32:56 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,7 +30,7 @@ void	ft_sort_tree(t_stack **stack)
 	int	first;
 	int	second;
 	int	third;
-
+	
 	first = (*stack)->index;
 	second = (*stack)->next->index;
 	third = (*stack)->next->next->index;

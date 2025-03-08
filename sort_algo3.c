@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/05 00:57:12 by manter            #+#    #+#             */
-/*   Updated: 2025/03/06 12:28:26 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/08 01:12:39 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,13 +16,13 @@ static int ft_cost_a(int target_pos, int size_a)
 {
     if( target_pos < size_a / 2)
         return (target_pos);
-    return (size_a - target_pos);
+    return (target_pos - size_a);//////
 }
 static int ft_cost_b(int pos, int size_b)
 {
     if( pos < size_b / 2)
         return (pos);
-    return (size_b - pos);
+    return (pos - size_b);//////
 }
 void ft_costs(t_stack **stack_a, t_stack **stack_b)
 {
@@ -59,5 +59,5 @@ void	chose_and_push(t_stack **stack_a, t_stack **stack_b)
 		}
 		head_b = head_b->next;
 	}
-	ft_push(cost_a, cost_b, stack_a, stack_b);
+    ft_push(cost_a, cost_b, stack_a, stack_b);
 }
