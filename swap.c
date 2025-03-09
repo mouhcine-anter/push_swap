@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/18 02:00:13 by manter            #+#    #+#             */
-/*   Updated: 2025/03/01 12:43:27 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/08 11:44:28 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,14 +17,11 @@ void static ft_swap(t_stack **stack)
 	t_stack	*first;
 	t_stack	*second;
 
-	if (ft_lstsize(*stack) < 2)
-		return ;
 	first = *stack;
 	second = first->next;
 	first->next = second->next;
 	second->next = first;
 	*stack = second;
-	return ;
 }
 void ft_sa(t_stack **stack_a)
 {

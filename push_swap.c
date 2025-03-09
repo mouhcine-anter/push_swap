@@ -6,14 +6,14 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 21:01:52 by manter            #+#    #+#             */
-/*   Updated: 2025/03/06 12:33:45 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/08 11:51:48 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 # include"push_swap.h"
-// void ll(){
-//     system("leaks push_swap");
-// }    
+void ll(){
+    system("leaks push_swap");
+}    
 
 int main(int ac , char **av)
 {
@@ -21,7 +21,7 @@ int main(int ac , char **av)
 	t_stack	*stack_b;
     int check;
 
-    // atexit(ll);
+    atexit(ll);
     stack_a = NULL;
     stack_b = NULL;
     if(ac > 1)

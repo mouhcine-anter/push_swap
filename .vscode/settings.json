@@ -11,6 +11,7 @@
         "memory": "c",
         "utility": "c",
         "__node_handle": "c",
-        "text": "cpp"
+        "text": "cpp",
+        "push_swap_bonus.h": "c"
     }
 }

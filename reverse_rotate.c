@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/01 12:44:10 by manter            #+#    #+#             */
-/*   Updated: 2025/03/06 12:19:10 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/08 11:44:16 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,8 +17,6 @@ static void	ft_reverse_rotate(t_stack **stack)
 	t_stack	*head;
 	t_stack	*last_node;
 
-	if (ft_lstsize(*stack) < 2)
-		return ;
 	head = *stack;
 	last_node = ft_lstlast(*stack);
 	while (head)

@@ -1,18 +1,18 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   check_ressource.c                                  :+:      :+:    :+:   */
+/*   check_ressource1.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 22:32:35 by manter            #+#    #+#             */
-/*   Updated: 2025/01/13 23:24:49 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/09 14:30:53 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-# include "push_swap.h"
+#include "push_swap_bonus.h"
 
-void	ft_putendl_fd(char *s)
+void	ft_putendl_fd_bonus(char *s)
 {
 	int	i;
 
@@ -33,14 +33,14 @@ int     ft_isdigit(int c)
 	else
 		return (0);
 }
-static char	*check_null(char const *s1, char const *s2)
+static char	*check_null_bonus(char const *s1, char const *s2)
 {
 	if (s1 == NULL)
 		return ((char *)s2);
 	return ((char *)s1);
 }
 
-char	*ft_strjoin(char const *s1, char const *s2)
+char	*ft_strjoin_bonus(char const *s1, char const *s2)
 {
 	size_t		i;
 	size_t		j;
@@ -65,7 +65,7 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	p[i] = '\0';
 	return (p);
 }
-char	*ft_strdup(const char *s1)
+char	*ft_strdup_bonus(const char *s1)
 {
 	int		i;
 	char	*p;
