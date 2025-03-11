@@ -6,13 +6,13 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/09 14:24:00 by manter            #+#    #+#             */
-/*   Updated: 2025/03/09 14:31:18 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/11 20:15:09 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap_bonus.h"
  
-static void	add_to_stack_bonus(t_stack **head, t_stack *new)
+static void	add_to_stack(t_stack **head, t_stack *new)
 {
 	t_stack	*tail;
 
@@ -23,11 +23,11 @@ static void	add_to_stack_bonus(t_stack **head, t_stack *new)
 		*head = new;
 		return ;
 	}
-	tail = get_stack_bottom_bonus(*head);
+	tail = get_stack_bottom(*head);
 	tail->next = new;
 }
 
-static t_stack	*new_stack_bonus(int size)
+static t_stack	*new_stack(int size)
 {
 	t_stack	*new;
 
@@ -39,11 +39,11 @@ static t_stack	*new_stack_bonus(int size)
 	return (new);
 }
 
-t_stack *ft_creat_stack_bonus(t_stack *stack_a, int checker, int i, int data)
+t_stack *ft_creat_stack(t_stack *stack_a, int checker, int i, int data)
 {
     if(checker == i)
-		stack_a = new_stack_bonus(data);
+		stack_a = new_stack(data);
     else
-        add_to_stack_bonus(&stack_a, new_stack_bonus(data)); // chek if this pass by reference is importent &stack_a
+        add_to_stack(&stack_a, new_stack(data)); // chek if this pass by reference is importent &stack_a
     return (stack_a);
 }

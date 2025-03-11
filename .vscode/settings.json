@@ -12,6 +12,19 @@
         "utility": "c",
         "__node_handle": "c",
         "text": "cpp",
-        "push_swap_bonus.h": "c"
+        "push_swap_bonus.h": "c",
+        "stdlib.h": "c",
+        "unistd.h": "c",
+        "__functional_base": "c",
+        "__memory": "c",
+        "functional": "c",
+        "iterator": "c",
+        "limits": "c",
+        "optional": "c",
+        "ratio": "c",
+        "system_error": "c",
+        "tuple": "c",
+        "type_traits": "c",
+        "vector": "c"
     }
 }

@@ -6,11 +6,12 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/09 14:10:59 by manter            #+#    #+#             */
-/*   Updated: 2025/03/09 14:43:56 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/11 20:27:27 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap_bonus.h"
+
 void ft_is_empty(int ac, char **av)
 {
     int i;

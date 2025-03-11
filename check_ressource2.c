@@ -6,13 +6,13 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 23:35:42 by manter            #+#    #+#             */
-/*   Updated: 2025/03/09 14:30:57 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/11 20:16:43 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap_bonus.h"
+#include "push_swap.h"
 
-size_t	ft_strlen_bonus(const char *s)
+size_t	ft_strlen(const char *s)
 {
 	size_t	i;
 
@@ -23,7 +23,7 @@ size_t	ft_strlen_bonus(const char *s)
 	}
 	return (i);
 }
-size_t	ft_strlcpy_bonus(char *dst, const char *src, size_t dstsize)
+size_t	ft_strlcpy(char *dst, const char *src, size_t dstsize)
 {
 	size_t	i;
 
@@ -40,7 +40,7 @@ size_t	ft_strlcpy_bonus(char *dst, const char *src, size_t dstsize)
 	return (ft_strlen(src));
 }
 
-t_stack	*get_stack_bottom_bonus(t_stack *head)
+t_stack	*get_stack_bottom(t_stack *head)
 {
 	while (head && head->next != NULL)
 		head = head->next;
@@ -60,7 +60,7 @@ void	free_stack(t_stack **head)
 	}
 	*head = NULL;
 }
-void	free_split_bonus(char **string)
+void	free_split(char **string)
 {	
 	int i;
 	
