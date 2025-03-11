@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/09 14:12:08 by manter            #+#    #+#             */
-/*   Updated: 2025/03/11 20:22:27 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/11 20:42:51 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,6 +42,7 @@ int ft_check_rules(char *str_input);
 char	*get_next_line(int fd);
 t_stack *ft_check(int ac, char **av, t_stack *stack_a);
 void ft_is_empty(int ac, char **av);
+int ft_apllaying_rules(t_stack **stack_a, t_stack **stack_b);
 t_stack *ft_creat_stack(t_stack *stack_a, int checker, int i, int data);
 t_stack *ft_creat_stack(t_stack *stack_a, int checker , int i, int data);
 t_stack	*get_stack_bottom(t_stack *head);
