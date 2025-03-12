@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/09 14:12:08 by manter            #+#    #+#             */
-/*   Updated: 2025/03/11 20:42:51 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/12 20:50:00 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,13 @@ typedef struct  s_rules
     char *rule;
     struct s_rule *next;
 } t_rules;
-
+int	ft_lstsize_bonus(t_stack *lst);
+void	free_rules_stack_bonus(t_rules **stack);
+int ft_check_rules(char *str_input);
+int	ft_apply_rules(t_stack **stack_a, t_stack **stack_b, char *str_input);
+t_rules	*ft_lstnew_bonus(char *content);
+void	ft_lstadd_back_bonus(t_rules **lst, t_rules *new);
+void ft_lst_free(t_rules **str);
 size_t	ft_strlcpy(char *dst, const char *src, size_t dstsize);
 char	*ft_strjoin(char const *s1, char const *s2);
 char    **ft_split(char const *s, char c);
