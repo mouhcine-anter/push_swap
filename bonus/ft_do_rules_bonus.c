@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/11 14:19:54 by manter            #+#    #+#             */
-/*   Updated: 2025/03/12 20:46:12 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/12 22:26:13 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ int ft_apllaying_rules(t_stack **stack_a, t_stack **stack_b)
     {
         if(ft_check_rules(string) == -1)
             return(free(string), ft_lst_free(&str),-1);
-        ft_lstadd_back_bonus(&str, ft_lstnew_bonus(string));
+        ft_lstadd_back(&str, ft_lstnew(string));
 		free(string);
 		string = get_next_line(0);
     }
@@ -30,11 +30,11 @@ int ft_apllaying_rules(t_stack **stack_a, t_stack **stack_b)
     while(tmp)
     {
         if(ft_apply_rules(stack_a, stack_b, tmp->rule) == -1)
-            return (free_rules_stack_bonus(&str), -1);
-        tmp = tmp -> next;
+            return (free_rules_stack(&str), -1);
+        tmp = tmp->next;
     }
-    free_rules_stack_bonus(&str);
-    if (ft_lstsize_bonus(*stack_b) == 0 && check_sort(stack_a))
+    free_rules_stack(&str);
+    if (ft_lstsize(*stack_b) == 0 && check_sort(stack_a))
 		return (1);
     return (0);
 }

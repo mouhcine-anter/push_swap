@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/09 14:12:08 by manter            #+#    #+#             */
-/*   Updated: 2025/03/12 20:50:00 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/12 22:54:37 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,19 +27,22 @@ typedef struct  s_stack
 typedef struct  s_rules
 {
     char *rule;
-    struct s_rule *next;
+    struct s_rules *next;
 } t_rules;
-int	ft_lstsize_bonus(t_stack *lst);
-void	free_rules_stack_bonus(t_rules **stack);
+char	*ft_strchr(const char *s, int c);
+size_t	ft_strlcpy(char *dst, const char *src, size_t dstsize);
+char	*ft_strchr(const char *s, int c);
+int	ft_lstsize(t_stack *lst);
+void	free_rules_stack(t_rules **stack);
 int ft_check_rules(char *str_input);
 int	ft_apply_rules(t_stack **stack_a, t_stack **stack_b, char *str_input);
-t_rules	*ft_lstnew_bonus(char *content);
-void	ft_lstadd_back_bonus(t_rules **lst, t_rules *new);
+t_rules	*ft_lstnew(char *content);
+void	ft_lstadd_back(t_rules **lst, t_rules *new);
 void ft_lst_free(t_rules **str);
 size_t	ft_strlcpy(char *dst, const char *src, size_t dstsize);
-char	*ft_strjoin(char const *s1, char const *s2);
+char	*ft_strjoin(char *s1, char *s2);
 char    **ft_split(char const *s, char c);
-char	*ft_strdup(const char *s1);
+char	*ft_strdup(char *s1);
 size_t	ft_strlen(const char *s);
 long     ft_atoi(const char *str);
 void	ft_putendl_fd(char *s);
@@ -58,6 +61,7 @@ void ft_pa(t_stack **b, t_stack **a);
 void ft_pb(t_stack **a, t_stack **b);
 void ft_sb(t_stack **stack_b);
 void ft_sa(t_stack **stack_a);
+void ft_ss(t_stack **stack_b, t_stack **stack_a);
 void ft_ra(t_stack **stack_a);
 void ft_rb(t_stack **stack_b);
 void	ft_rra(t_stack **stack_a);
@@ -65,6 +69,7 @@ void	ft_rrb(t_stack **stack_b);
 void	free_split(char **string);
 int	ft_lstsize(t_stack *lst);
 t_stack	*ft_lstlast(t_stack *lst);
+t_rules	*ft_lstlast2(t_rules *lst);
 int	check_sort(t_stack **stack);
 void ft_rr(t_stack **stack_a, t_stack **stack_b);
 void ft_rrr(t_stack **stack_a, t_stack **stack_b);

@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/01 12:34:19 by manter            #+#    #+#             */
-/*   Updated: 2025/03/11 20:47:30 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/12 22:58:28 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,20 +21,16 @@ t_stack	*ft_lstlast(t_stack *lst)
 	return (lst);
 }
 
-int	ft_lstsize(t_stack *lst)
+t_rules	*ft_lstlast2(t_rules *lst)
 {
-	int		count;
-
-	count = 0;
-	while (lst != NULL)
-	{
+	if (lst == NULL)
+		return (NULL);
+	while (lst->next != NULL)
 		lst = lst->next;
-		count++;
-	}
-	return (count);
+	return (lst);
 }
 
-void	ft_lstadd_back_bonus(t_rules **lst, t_rules *new)
+void	ft_lstadd_back(t_rules **lst, t_rules *new)
 {
 	t_rules	*tmp;
 
@@ -45,18 +41,18 @@ void	ft_lstadd_back_bonus(t_rules **lst, t_rules *new)
 		*lst = new;
 		return ;
 	}
-	tmp = ft_last2_bonus(*lst);
+	tmp = ft_lstlast2(*lst);
 	tmp->next = new;
 }
 
-t_rules	*ft_lstnew_bonus(char *content)
+t_rules	*ft_lstnew(char *content)
 {
 	t_rules	*element;
 
 	element = malloc(sizeof(t_rules));
 	if (element == NULL)
 		return (NULL);
-	element->rule = ft_strdup_bonus(content);
+	element->rule = ft_strdup(content);
 	if (!element->rule)
 	{
 		free(element);

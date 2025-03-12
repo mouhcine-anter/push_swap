@@ -6,7 +6,7 @@ SRCS = main.c atoi.c check_ressource1.c check_ressource2.c ft_check.c ft_split.c
 BONUS = bonus/atoi_bonus.c bonus/check_input_bonus.c bonus/check_input2_bonus.c bonus/check_ressource1_bonus.c \
         bonus/check_ressource2_bonus.c bonus/ft_chek_sort_bonus.c bonus/ft_do_rules_bonus.c bonus/ft_do_rules2_bonus.c \
         bonus/ft_do_rules3_bonus.c bonus/ft_is_empty_bonus.c bonus/ft_split_bonus.c bonus/get_next_line_bonus.c \
-        bonus/get_next_line_utils_bonus.c bonus/liste_ressources1_bonus.c bonus/liste_ressources2_bonus.c \
+        bonus/get_next_line_utils_bonus.c bonus/liste_ressources1_bonus.c \
         bonus/checker_bonus.c bonus/push_bonus.c bonus/reverse_rotate_bonus.c bonus/rotate_bonus.c bonus/swap_bonus.c
 
 

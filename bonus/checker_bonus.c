@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   main.c                                             :+:      :+:    :+:   */
+/*   checker_bonus.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/09 14:08:01 by manter            #+#    #+#             */
-/*   Updated: 2025/03/11 20:49:31 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/12 22:50:04 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,9 +23,10 @@ int main(int ac, char **av)
     int check;
 
     atexit(ll);
-    
+    stack_a = NULL;
+    stack_b = NULL;
     ft_check(ac, av ,stack_a);
-    check = ft_apllaying_rules(stack_a, stack_b);
+    check = ft_apllaying_rules(&stack_a, &stack_b);
     if (check == -1)
 		write(2, "Error\n", 6);
 	else if (check == 1)
