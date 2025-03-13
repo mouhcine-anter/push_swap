@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/15 02:04:25 by manter            #+#    #+#             */
-/*   Updated: 2025/03/11 20:23:17 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/13 13:47:37 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,10 +25,8 @@ static void push(t_stack **source, t_stack **destination)
 void ft_pa(t_stack **b, t_stack **a)
 {
     push(b,a);
-    ft_putendl_fd("pa");
 }
 void ft_pb(t_stack **a, t_stack **b)
 {
     push(a,b);
-    ft_putendl_fd("pb");
 }

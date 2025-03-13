@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 20:36:55 by manter            #+#    #+#             */
-/*   Updated: 2025/03/11 20:23:06 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/13 13:55:45 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -92,7 +92,7 @@ char	**ft_split(char const *s, char c)
 {
 	char			**s1;
 	unsigned int	c_words;
-
+	
 	if (!s)
 		return (NULL);
 	c_words = ft_count_words(s, c);

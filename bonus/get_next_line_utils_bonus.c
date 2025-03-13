@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/11 14:02:53 by manter            #+#    #+#             */
-/*   Updated: 2025/03/12 23:12:19 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/13 14:00:09 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -78,7 +78,7 @@ char	*ft_strjoin(char *s1, char *s2)
 	}
 	while (j < s2_len)
 		p[i++] = s2[j++];
-	return (p[i] = '\0', free(s1), p);
+	return (p[i] = '\0', free(s1), p);//////the main friking prob is here !!!!!!!!!!!!!!!
 }
 
 char	*ft_strchr(const char *s, int c)

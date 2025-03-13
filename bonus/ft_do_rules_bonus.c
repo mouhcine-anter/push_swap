@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/11 14:19:54 by manter            #+#    #+#             */
-/*   Updated: 2025/03/12 22:26:13 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/13 13:33:23 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,7 @@ int ft_apllaying_rules(t_stack **stack_a, t_stack **stack_b)
     t_rules *tmp;
     char *string;
 
+    str =  NULL;
     string = get_next_line(0);
     while(string)
     {
@@ -30,10 +31,10 @@ int ft_apllaying_rules(t_stack **stack_a, t_stack **stack_b)
     while(tmp)
     {
         if(ft_apply_rules(stack_a, stack_b, tmp->rule) == -1)
-            return (free_rules_stack(&str), -1);
+            return (ft_lst_free(&str), -1);
         tmp = tmp->next;
     }
-    free_rules_stack(&str);
+    ft_lst_free(&str);
     if (ft_lstsize(*stack_b) == 0 && check_sort(stack_a))
 		return (1);
     return (0);

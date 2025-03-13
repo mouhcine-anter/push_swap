@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/09 14:12:08 by manter            #+#    #+#             */
-/*   Updated: 2025/03/12 23:12:44 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/13 12:52:27 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,6 @@ char	*ft_strchr(const char *s, int c);
 size_t	ft_strlcpy(char *dst, const char *src, size_t dstsize);
 char	*ft_strchr(const char *s, int c);
 int	ft_lstsize(t_stack *lst);
-void	free_rules_stack(t_rules **stack);
 int ft_check_rules(char *str_input);
 int	ft_apply_rules(t_stack **stack_a, t_stack **stack_b, char *str_input);
 t_rules	*ft_lstnew(char *content);
