@@ -1,19 +1,17 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   push_swap.c                                        :+:      :+:    :+:   */
+/*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 21:01:52 by manter            #+#    #+#             */
-/*   Updated: 2025/03/12 13:44:38 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/14 14:14:54 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 # include"push_swap.h"
-// void ll(){
-//     system("leaks push_swap");
-// }    
+
 
 int main(int ac , char **av)
 {
@@ -26,7 +24,7 @@ int main(int ac , char **av)
     stack_b = NULL;
     if(ac > 1)
         stack_a = ft_check(ac, av, stack_a);
-    check = check_sort(&stack_a);
+    check = check_sort(&stack_a); 
     if(!check)
         the_big_bang(&stack_a, &stack_b);
     free_stack(&stack_a);

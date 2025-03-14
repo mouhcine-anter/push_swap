@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/01 12:31:06 by manter            #+#    #+#             */
-/*   Updated: 2025/03/13 13:47:06 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/14 14:25:24 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,6 @@ void static rotate(t_stack **stack)
 void ft_ra(t_stack **stack_a)
 {
     rotate(stack_a);
-
 }
 void ft_rb(t_stack **stack_b)
 {
