@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/11 14:36:51 by manter            #+#    #+#             */
-/*   Updated: 2025/03/12 22:21:13 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/15 00:41:11 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,12 +50,13 @@ int ft_check_rules(char *str_input)
 		return (-1);
 	return (1);
 }
+
 int	ft_apply_rules(t_stack **stack_a, t_stack **stack_b, char *str_input)
 {
 	if (ft_strcmp(str_input, "pa\n") == 0)
-		ft_pa(stack_a, stack_b);
+		ft_pa(stack_b, stack_a);
 	else if (ft_strcmp(str_input, "pb\n") == 0)
-		ft_pb(stack_b, stack_a);
+		ft_pb(stack_a, stack_b);
 	else if (ft_strcmp(str_input, "sa\n") == 0)
 		ft_sa(stack_a);
 	else if (ft_strcmp(str_input, "sb\n") == 0)
@@ -76,5 +77,5 @@ int	ft_apply_rules(t_stack **stack_a, t_stack **stack_b, char *str_input)
 		ft_rrr(stack_a, stack_b);
 	else
 		return (-1);
-	return (0);
+	return (1);
 }

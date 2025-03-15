@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   get_next_line.c                                    :+:      :+:    :+:   */
+/*   get_next_line_bonus.c                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/11 14:02:59 by manter            #+#    #+#             */
-/*   Updated: 2025/03/11 14:03:09 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/15 14:32:51 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -97,7 +97,7 @@ char	*ft_read_from_file(int fd, char *rest)
 		if (bite_read == -1)
 			return (NULL);
 		buffer[bite_read] = '\0';
-		rest = ft_strjoin(rest, buffer);
+		rest = ft_strjoin2(rest, buffer);
 		if (!rest)
 			break ;
 	}

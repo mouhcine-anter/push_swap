@@ -6,22 +6,23 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/15 02:04:25 by manter            #+#    #+#             */
-/*   Updated: 2025/03/13 13:47:37 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/15 00:20:26 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap_bonus.h"
 static void push(t_stack **source, t_stack **destination)
 {
-    t_stack *tmp;
+	t_stack	*tmp;
 
-    if (*source == NULL)
-        return ;
-    tmp = (*source)->next;
-    (*source)->next = *destination;
-    *destination = *source;
-    *source = tmp;
+	if (*source == NULL)
+		return ;
+	tmp = (*source)->next;
+	(*source)->next = *destination;
+	*destination = *source;
+	*source = tmp;
 }
+
 void ft_pa(t_stack **b, t_stack **a)
 {
     push(b,a);

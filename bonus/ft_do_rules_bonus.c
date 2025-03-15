@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/11 14:19:54 by manter            #+#    #+#             */
-/*   Updated: 2025/03/13 13:33:23 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/15 14:39:18 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,7 +35,7 @@ int ft_apllaying_rules(t_stack **stack_a, t_stack **stack_b)
         tmp = tmp->next;
     }
     ft_lst_free(&str);
-    if (ft_lstsize(*stack_b) == 0 && check_sort(stack_a))
+    if (check_sort(stack_a) && ft_lstsize(*stack_b) == 0)
 		return (1);
     return (0);
 }

@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/09 14:12:08 by manter            #+#    #+#             */
-/*   Updated: 2025/03/13 12:52:27 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/15 14:34:47 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,6 +29,8 @@ typedef struct  s_rules
     char *rule;
     struct s_rules *next;
 } t_rules;
+char	*check_null(char *s1, char *s2);
+char	*ft_strjoin2(char *s1, char *s2);
 char	*ft_strchr(const char *s, int c);
 size_t	ft_strlcpy(char *dst, const char *src, size_t dstsize);
 char	*ft_strchr(const char *s, int c);
@@ -76,6 +78,6 @@ void ft_rotate(t_stack **stack_a);
 
 #ifndef BUFFER_SIZE
 # define BUFFER_SIZE 2025
-#endif
+#endif 
 
 #endif

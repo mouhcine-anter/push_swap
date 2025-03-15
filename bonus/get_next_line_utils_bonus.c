@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/11 14:02:53 by manter            #+#    #+#             */
-/*   Updated: 2025/03/14 13:57:29 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/15 14:34:36 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,14 +45,7 @@ char	*ft_strdup(char *s1)
 	return (dst);
 }
 
-char	*check_null(char *s1, char *s2)
-{
-	if (s1 == NULL)
-		return ((char *)s2);
-	return ((char *)s1);
-}
-
-char	*ft_strjoin(char *s1, char *s2)
+char	*ft_strjoin2(char *s1, char *s2)
 {
 	int			i;
 	int			j;
