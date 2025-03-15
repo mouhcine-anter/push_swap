@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 22:32:35 by manter            #+#    #+#             */
-/*   Updated: 2025/03/12 22:58:42 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/15 22:30:08 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,10 +28,18 @@ void	ft_putendl_fd(char *s)
 }
 int     ft_isdigit(int c)
 {
-	if (c >= '0' && c <= '9')
+	if ((c >= '0' && c <= '9') || (c >= 9 && c<= 13) || c == 32)
 		return (1);
 	else
 		return (0);
 }
+void to_space(char    *str)
+{
+    int i;
 
+    i = -1;
+    while (str[++i])
+        if ((str[i] >= 9 && str[i] <= 13 ))
+            (str[i]) = ' ';
+}
 

@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/01 12:31:06 by manter            #+#    #+#             */
-/*   Updated: 2025/03/14 14:25:24 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/15 15:50:24 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,8 @@ void static rotate(t_stack **stack)
 	t_stack	*head;
 	t_stack	*last_node;
 
+	if (*stack == NULL || (*stack)->next == NULL)
+	 	return ;
 	last_node = ft_lstlast(*stack);
 	head = *stack;
 	last_node->next = head;

@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/01 23:46:29 by manter            #+#    #+#             */
-/*   Updated: 2025/03/14 20:01:02 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/15 17:14:46 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ int	check_sort(t_stack **stack)
 {
 	t_stack	*tmp;
 
-	if (!stack)
+	if (!stack || !*stack || !(*stack) -> next)
 		return (1);
 	tmp = *stack;
 	while (tmp->next)

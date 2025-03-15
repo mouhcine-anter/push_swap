@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 21:21:27 by manter            #+#    #+#             */
-/*   Updated: 2025/03/03 19:54:12 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/15 22:22:58 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,9 @@ static int ft_is_duplicate(long value, char **str, int i)
 static int ft_is_number(char *str)
 {
     int i = 0;
-
+    
+    while (str[i] != '\0' && ((str[i] >= 9 && str[i] <= 13) || (str[i] == 32)))
+		i++;
     if (str[i] == '+' || str[i] == '-')
         i++;
     if (str[i] == '\0')
@@ -42,6 +44,7 @@ static int ft_is_number(char *str)
             return (0);
         i++;
     }
+    
     return (1);
 }
 static char **ft_join_split_argument(char **av, int ac)
@@ -67,7 +70,8 @@ static char **ft_join_split_argument(char **av, int ac)
 		free(save_address);
 		i++;	
 	}
-	f_string = ft_split(tmp_pointer, ' ');
+	to_space(tmp_pointer);
+    f_string = ft_split(tmp_pointer, ' ');
 	free(tmp_pointer);
 	return (f_string);
 }
@@ -83,7 +87,10 @@ t_stack *ft_check(int ac, char **av, t_stack *stack_a)
     i = 0;
     checker = i;
     string = ft_join_split_argument(av, ac);// leaks
-     
+    if(!string)
+    {  
+        return (NULL);
+    }
     while(string[i])
     {
         storage = ft_atoi(string[i]);

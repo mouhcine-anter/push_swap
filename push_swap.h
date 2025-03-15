@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 20:32:52 by manter            #+#    #+#             */
-/*   Updated: 2025/03/15 15:01:58 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/15 22:22:15 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,8 +29,7 @@ int cost_b;
 struct s_stack *next;
 } t_stack;
 
-// # define malloc(x) NULL
-
+void to_space(char    *str);
 size_t	ft_strlcpy(char *dst, const char *src, size_t dstsize);
 char	*ft_strjoin(char const *s1, char const *s2);
 char    **ft_split(char const *s, char c);

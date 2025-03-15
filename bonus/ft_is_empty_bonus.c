@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/09 14:10:59 by manter            #+#    #+#             */
-/*   Updated: 2025/03/12 22:40:35 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/15 16:19:52 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,6 +35,7 @@ void ft_is_empty(int ac, char **av)
         if(flage)
         {
             ft_putendl_fd("Error");
+            exit(1);
         }
         i++;
     } 

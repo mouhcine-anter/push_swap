@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/01 12:34:19 by manter            #+#    #+#             */
-/*   Updated: 2025/03/01 13:48:22 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/15 22:22:04 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,4 +32,13 @@ int	ft_lstsize(t_stack *lst)
 		count++;
 	}
 	return (count);
+}
+void to_space(char    *str)
+{
+    int i;
+
+    i = -1;
+    while (str[++i])
+        if ((str[i] >= 9 && str[i] <= 13 ))
+            (str[i]) = ' ';
 }

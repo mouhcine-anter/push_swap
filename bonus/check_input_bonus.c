@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/09 14:21:43 by manter            #+#    #+#             */
-/*   Updated: 2025/03/13 13:56:35 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/15 22:31:14 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,6 +67,7 @@ static char **ft_join_split_argument(char **av, int ac)
         free(save_address);
         i++;
 	}
+    to_space(tmp_pointer);
     f_string = ft_split(tmp_pointer, ' ');
 	free(tmp_pointer);
 	return (f_string);
@@ -84,7 +85,8 @@ t_stack *ft_check(int ac, char **av, t_stack *stack_a)
     checker = i;
     ft_is_empty(ac, av);
     string = ft_join_split_argument(av, ac);// leaks
-
+    if(!string)
+        return(NULL);
     while(string[i])
     {
         storage = ft_atoi(string[i]);
@@ -100,3 +102,5 @@ t_stack *ft_check(int ac, char **av, t_stack *stack_a)
     free_split(string);
     return (stack_a);
 }
+
+////  deff btw (./push_swap " ") && (./push_swap "       " " " ) /// tab thing 

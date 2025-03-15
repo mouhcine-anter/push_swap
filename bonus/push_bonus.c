@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/15 02:04:25 by manter            #+#    #+#             */
-/*   Updated: 2025/03/15 00:20:26 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/15 20:59:54 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 static void push(t_stack **source, t_stack **destination)
 {
 	t_stack	*tmp;
-
+	
 	if (*source == NULL)
 		return ;
 	tmp = (*source)->next;

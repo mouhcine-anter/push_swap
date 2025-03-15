@@ -28,6 +28,7 @@
         "vector": "c",
         "sstream": "c",
         "string": "c",
-        "iosfwd": "c"
+        "iosfwd": "c",
+        "limits.h": "c"
     }
 }
