@@ -6,11 +6,11 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 20:36:55 by manter            #+#    #+#             */
-/*   Updated: 2025/03/13 13:55:45 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/16 16:58:45 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-# include "push_swap_bonus.h"
+#include "push_swap_bonus.h"
 
 static char	**free_array(char **ptr, int i)
 {
@@ -20,7 +20,7 @@ static char	**free_array(char **ptr, int i)
 		free(ptr[i]);
 	}
 	free(ptr);
-	return (0);
+	return (NULL);
 }
 
 static char	*ft_print_strings(char *str, const char *s, int j, int word_len)
@@ -92,7 +92,7 @@ char	**ft_split(char const *s, char c)
 {
 	char			**s1;
 	unsigned int	c_words;
-	
+
 	if (!s)
 		return (NULL);
 	c_words = ft_count_words(s, c);

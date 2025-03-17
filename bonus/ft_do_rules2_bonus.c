@@ -6,12 +6,11 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/11 14:36:51 by manter            #+#    #+#             */
-/*   Updated: 2025/03/15 00:41:11 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/16 16:49:02 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-# include "push_swap_bonus.h"
-
+#include "push_swap_bonus.h"
 
 static int	ft_strcmp(char *s1, char *s2)
 {
@@ -22,7 +21,8 @@ static int	ft_strcmp(char *s1, char *s2)
 		i++;
 	return (s1[i] - s2[i]);
 }
-int ft_check_rules(char *str_input)
+
+int	ft_check_rules(char	*str_input)
 {
 	if (ft_strcmp(str_input, "pa\n") == 0)
 		return (1);

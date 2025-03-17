@@ -6,15 +6,15 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/11 14:41:35 by manter            #+#    #+#             */
-/*   Updated: 2025/03/14 20:13:40 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/16 16:50:51 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-# include "push_swap_bonus.h"
+#include "push_swap_bonus.h"
 
-void ft_lst_free(t_rules **str)
+void	ft_lst_free(t_rules **str)
 {
-    t_rules	*tmp;
+	t_rules	*tmp;
 
 	if (!str || !(*str))
 		return ;

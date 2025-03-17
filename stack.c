@@ -6,12 +6,12 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/20 05:29:50 by manter            #+#    #+#             */
-/*   Updated: 2025/03/05 21:24:24 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/16 19:39:31 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
- 
+
 static void	add_to_stack(t_stack **head, t_stack *new)
 {
 	t_stack	*tail;
@@ -31,7 +31,7 @@ static t_stack	*new_stack(int size)
 {
 	t_stack	*new;
 
-	new = malloc(sizeof * new);
+	new = malloc(sizeof(*new));
 	if (!new)
 		return (NULL);
 	new->value = size;
@@ -44,11 +44,11 @@ static t_stack	*new_stack(int size)
 	return (new);
 }
 
-t_stack *ft_creat_stack(t_stack *stack_a, int checker, int i, int data)
+t_stack	*ft_creat_stack(t_stack *stack_a, int checker, int i, int data)
 {
-    if(checker == i)
+	if (checker == i)
 		stack_a = new_stack(data);
-    else
-        add_to_stack(&stack_a, new_stack(data)); // chek if this pass by reference is importent &stack_a
-    return (stack_a);
+	else
+		add_to_stack(&stack_a, new_stack(data));
+	return (stack_a);
 }

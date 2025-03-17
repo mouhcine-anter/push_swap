@@ -1,16 +1,16 @@
- /* ************************************************************************** */
+/* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_resources.c                                     :+:      :+:    :+:   */
+/*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 20:36:55 by manter            #+#    #+#             */
-/*   Updated: 2025/01/13 21:11:44 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/16 17:49:58 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-# include "push_swap.h"
+#include "push_swap.h"
 
 static char	**free_array(char **ptr, int i)
 {
@@ -20,7 +20,7 @@ static char	**free_array(char **ptr, int i)
 		free(ptr[i]);
 	}
 	free(ptr);
-	return (0);
+	return (NULL);
 }
 
 static char	*ft_print_strings(char *str, const char *s, int j, int word_len)

@@ -6,18 +6,17 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/01 23:46:29 by manter            #+#    #+#             */
-/*   Updated: 2025/03/15 17:14:46 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/16 16:42:55 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-# include"push_swap_bonus.h"
-
+#include "push_swap_bonus.h"
 
 int	check_sort(t_stack **stack)
 {
 	t_stack	*tmp;
 
-	if (!stack || !*stack || !(*stack) -> next)
+	if (!stack || !*stack || !(*stack)->next)
 		return (1);
 	tmp = *stack;
 	while (tmp->next)

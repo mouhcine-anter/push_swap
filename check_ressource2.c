@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 23:35:42 by manter            #+#    #+#             */
-/*   Updated: 2025/03/11 20:16:43 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/16 17:46:48 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,6 +23,7 @@ size_t	ft_strlen(const char *s)
 	}
 	return (i);
 }
+
 size_t	ft_strlcpy(char *dst, const char *src, size_t dstsize)
 {
 	size_t	i;
@@ -46,6 +47,7 @@ t_stack	*get_stack_bottom(t_stack *head)
 		head = head->next;
 	return (head);
 }
+
 void	free_stack(t_stack **head)
 {
 	t_stack	*tmp;
@@ -60,10 +62,11 @@ void	free_stack(t_stack **head)
 	}
 	*head = NULL;
 }
+
 void	free_split(char **string)
-{	
-	int i;
-	
+{
+	int	i;
+
 	i = 0;
 	while (string[i])
 	{
@@ -72,4 +75,3 @@ void	free_split(char **string)
 	}
 	free(string);
 }
-

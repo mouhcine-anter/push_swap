@@ -6,11 +6,11 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/01 12:34:19 by manter            #+#    #+#             */
-/*   Updated: 2025/03/12 22:58:28 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/16 17:00:10 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-# include"push_swap_bonus.h"
+#include "push_swap_bonus.h"
 
 t_stack	*ft_lstlast(t_stack *lst)
 {
