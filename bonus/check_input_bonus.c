@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/09 14:21:43 by manter            #+#    #+#             */
-/*   Updated: 2025/03/16 17:51:49 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/17 21:10:03 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -70,7 +70,6 @@ static char	**ft_join_split_argument(char **av, int ac)
 		free(save_address);
 		i++;
 	}
-	to_space(tmp_pointer);
 	f_string = ft_split(tmp_pointer, ' ');
 	free(tmp_pointer);
 	return (f_string);
@@ -95,9 +94,9 @@ t_stack	*ft_check(int ac, char **av, t_stack *stack_a)
 	{
 		storage = ft_atoi(string[i]);
 		if (ft_is_number(string[i]) == 0)
-			ft_print_error("Error: Invalid number");
+			ft_print_error("Error");
 		if (ft_is_duplicate(storage, string, i) == 0)
-			ft_print_error("Error: Duplicate value");
+			ft_print_error("Error");
 		stack_a = ft_creat_stack(stack_a, checker, i, storage);
 		i++;
 	}

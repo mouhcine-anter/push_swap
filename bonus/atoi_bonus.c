@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 22:15:07 by manter            #+#    #+#             */
-/*   Updated: 2025/03/16 21:37:23 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/17 21:10:15 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,7 @@ long	ft_atoi(const char *str)
 	{
 		result = result * 10 + (*str - '0');
 		if (result * sign > INT_MAX || result * sign < INT_MIN)
-			ft_print_error("Error: Value out of range");
+			ft_print_error("Error");
 		str++;
 	}
 	return (result * sign);

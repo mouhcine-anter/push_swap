@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 20:32:52 by manter            #+#    #+#             */
-/*   Updated: 2025/03/16 20:31:48 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/18 15:09:13 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,6 @@
 # include <unistd.h>
 # include <limits.h>
 # include <stdlib.h>
-# include <stdio.h>
 
 typedef struct s_stack
 {
@@ -29,7 +28,6 @@ typedef struct s_stack
 	struct s_stack	*next;
 }	t_stack;
 
-void		to_space(char *str);
 size_t		ft_strlcpy(char *dst, const char *src, size_t dstsize);
 char		*ft_strjoin(char const *s1, char const *s2);
 char		**ft_split(char const *s, char c);

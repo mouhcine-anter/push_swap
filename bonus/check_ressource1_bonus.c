@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/13 22:32:35 by manter            #+#    #+#             */
-/*   Updated: 2025/03/16 21:09:11 by manter           ###   ########.fr       */
+/*   Updated: 2025/03/17 21:12:38 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,17 +32,4 @@ int	ft_isdigit(int c)
 	if (c >= '0' && c <= '9')
 		return (1);
 	return (0);
-}
-
-void	to_space(char *str)
-{
-	int	i;
-
-	i = 0;
-	while (str[i])
-	{
-		if (str[i] >= 9 && str[i] <= 13)
-			str[i] = ' ';
-		i++;
-	}
 }

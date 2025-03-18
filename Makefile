@@ -20,7 +20,7 @@ NAME_BONUS = checker
 
 CC = cc
 RM = rm -f
-CFLAGS = -Wall -Wextra -Werror 
+CFLAGS = -Wall -Wextra -Werror
 %.o: %.c
 	${CC} ${CFLAGS} -c $< -o $@
 
